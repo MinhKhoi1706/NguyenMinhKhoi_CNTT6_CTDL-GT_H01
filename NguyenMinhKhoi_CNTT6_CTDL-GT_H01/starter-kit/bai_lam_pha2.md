@@ -4,8 +4,8 @@
 - **Họ tên: Nguyễn Minh Khôi**
 - **Lớp: CNTT6**
 - **Link repository: https://github.com/MinhKhoi1706/NguyenMinhKhoi_CNTT6_CTDL-GT_H01**
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini): Gemini**
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng: https://share.gemini.google/h1ujNz1qgn9p**
 
 ## 4.6. Hội viên rời hàng chờ
 
