@@ -3,7 +3,7 @@
 - **Mã đề:** 06
 - **Họ tên: Nguyễn Minh Khôi**
 - **Lớp: CNTT6**
-- **Link repository:**
+- **Link repository: https://github.com/MinhKhoi1706/NguyenMinhKhoi_CNTT6_CTDL-GT_H01**
 - **Hệ điều hành (Windows/macOS): Windows**
 - **Phiên bản Python (gõ `python --version`):**
 
